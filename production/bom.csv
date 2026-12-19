@@ -1,0 +1,10 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+C1,1206,1,100nF,
+C2,1206,1,470uF,
+J1,PinSocket_1x03_P2.54mm_Vertical,1,Conn_01x03,
+J2,USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal,1,USB_C_Receptacle_PowerOnly_6P,
+J3,2816,1,Conn_01x02,
+R1,1206,1,62Ω,
+"R2, R3",1206,2,5.1k,
+U1,XIAO-ESP32-S3-DIP,1,XIAO-ESP32-S3-SMD,
+U2,DBV5,1,SN74AHCT1G125DBVR,
