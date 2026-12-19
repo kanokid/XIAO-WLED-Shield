@@ -5,7 +5,7 @@ It includes a level shifter for the data line to an addressable strip \(ex: WS28
 There are also power injection pads for longer strips if needed, and a secondary USB port that powers both the XIAO and the strips to avoid strain on the XIAO's 5 volt line.
 You can either SMD solder the xiao into place or solder headers on, though the rest of the parts are SMD for space saving reasons.
 
-## Pictures:**
+## **Pictures:**
 ### **Schematic:**
 <img width="985" height="597" alt="image" src="https://github.com/user-attachments/assets/b64ea345-c7bb-4654-8347-7c57b418a366" />
 
